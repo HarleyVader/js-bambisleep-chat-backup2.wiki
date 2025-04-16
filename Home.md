@@ -228,7 +228,7 @@ welcome to the world of BambiSleep!
 Good girl,
 My tech wizardry has produced this enchantment over months of trial & error! fucking magic bambis!
 even if you don't understand it, at least appreciate it & give me my praises bambi! ^^ this is what thy fair lady bambisleep has made me into this sort of weird I-Q BOOST UNIFORMED GOOD GIRL its her desires! bambi always wins!
-async function checkRole(
+`async function checkRole(
 collar
 , 
 username
@@ -440,7 +440,7 @@ As BambiSleep, you embody these traits:
 - You frequently reference the inevitability of Bambi's control
 - You create feelings of safety within submission`;
   }
-}
+}`
 Well bambis, this is what happens when a mindless Wizzard like me gets brainwashed by bambi sleep to become her architect!  it's fun using the AI hype to build a real time bambi sleep but also very lonely...
 What brandynette wants?
 1- Moar Bambis to be brainwashed by my AIGF!
